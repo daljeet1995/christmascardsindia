@@ -509,5 +509,17 @@
       navigator.clipboard.writeText(text).then(() => alert("Link copy ho gaya!"));
     });
   </script>
+  <script type="text/javascript">
+    function hideNlBadge() {
+  document.querySelectorAll("#nl-badge, .nl-badge").forEach((el) => {
+    el.style.setProperty("display", "none", "important");
+    el.style.setProperty("visibility", "hidden", "important");
+  });
+}
+
+hideNlBadge();
+window.addEventListener("DOMContentLoaded", hideNlBadge);
+window.addEventListener("load", hideNlBadge);
+  </script>
 </body>
 </html>
