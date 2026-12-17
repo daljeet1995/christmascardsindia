@@ -25,24 +25,36 @@
   <script src="https://cdn.jsdelivr.net/npm/canvas-confetti@1.9.3/dist/confetti.browser.min.js"></script>
 
   <script type="application/ld+json">
-  {
-    "@context": "https://schema.org",
-    "@graph": [
-      {
-        "@type": "Product",
-        "name": "Luxury Personalized Christmas & New Year Card Online",
-        "description": "Luxury animated Christmas and New Year greeting card with wax-seal surprise reveal, golden foil styling, PNG download, and instant shareable link across India.",
-        "offers": {
-          "@type": "Offer",
-          "price": "9",
-          "priceCurrency": "INR",
-          "availability": "https://schema.org/InStock",
-          "url": "https://christmascardsindia.netlify.app/"
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "Product",
+      "name": "Luxury Personalized Christmas & New Year Card Online",
+      "description": "Luxury animated Christmas and New Year greeting card with wax-seal surprise reveal, golden foil styling, PNG download, and instant shareable link across India.",
+      "image": [
+        "https://christmascardsindia.netlify.app/images/card-preview.jpg"
+      ],
+      "brand": {
+        "@type": "Brand",
+        "name": "Christmas Cards India"
+      },
+      "offers": {
+        "@type": "Offer",
+        "price": "9",
+        "priceCurrency": "INR",
+        "availability": "https://schema.org/InStock",
+        "url": "https://christmascardsindia.netlify.app/",
+        "hasMerchantReturnPolicy": {
+          "@type": "MerchantReturnPolicy",
+          "applicableCountry": "IN",
+          "returnPolicyCategory": "https://schema.org/MerchantReturnNotPermitted"
         }
       }
-    ]
-  }
-  </script>
+    }
+  ]
+}
+</script>
 
   <style>
     :root {
