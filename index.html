@@ -509,17 +509,30 @@
       navigator.clipboard.writeText(text).then(() => alert("Link copy ho gaya!"));
     });
   </script>
-  <script type="text/javascript">
-    function hideNlBadge() {
-  document.querySelectorAll("#nl-badge, .nl-badge").forEach((el) => {
-    el.style.setProperty("display", "none", "important");
-    el.style.setProperty("visibility", "hidden", "important");
-  });
-}
+  <script>
+  (function () {
+    const selector = "#nl-badge, .nl-badge";
 
-hideNlBadge();
-window.addEventListener("DOMContentLoaded", hideNlBadge);
-window.addEventListener("load", hideNlBadge);
-  </script>
+    function cleanBadge() {
+      document.querySelectorAll(selector).forEach((el) => {
+        el.style.setProperty("display", "none", "important");
+        el.style.setProperty("visibility", "hidden", "important");
+        el.remove();
+      });
+    }
+
+    cleanBadge();
+    window.addEventListener("DOMContentLoaded", cleanBadge);
+    window.addEventListener("load", cleanBadge);
+
+    const observer = new MutationObserver(cleanBadge);
+    observer.observe(document.documentElement, {
+      childList: true,
+      subtree: true,
+      attributes: true,
+      attributeFilter: ["style", "class"]
+    });
+  })();
+</script>
 </body>
 </html>
