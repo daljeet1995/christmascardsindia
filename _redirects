@@ -1,0 +1,1 @@
+"/index.html   /   301!" | Out-File -FilePath _redirects -Encoding utf8
